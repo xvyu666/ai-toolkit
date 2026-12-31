@@ -1,0 +1,41 @@
+name: 问题反馈
+description: 报告条目、文档或仓库工具的问题
+title: "[Bug] "
+labels: ["bug"]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: 问题描述
+      description: 发生了什么？涉及哪个条目或文件？
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: 期望结果
+    validations:
+      required: true
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: 复现步骤
+      description: 请提供可复现的步骤、命令或最小示例
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: 环境
+      placeholder: 例如 Windows 11 / Node 24 / DSH 0.4.0
+    validations:
+      required: false
+  - type: checkboxes
+    id: confirm
+    attributes:
+      label: 确认
+      options:
+        - label: 已搜索现有 Issue，未找到重复问题
+          required: true
+        - label: 已移除日志与截图中的密钥、路径和个人信息
+          required: true

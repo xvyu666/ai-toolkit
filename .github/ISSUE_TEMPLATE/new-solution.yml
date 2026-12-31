@@ -1,0 +1,43 @@
+name: 方案投稿
+description: 投稿或推荐一个 AI 方案（提示词 / 工作流 / 操作手册）
+title: "[Solution] "
+labels: ["enhancement"]
+body:
+  - type: input
+    id: name
+    attributes:
+      label: 方案名称
+      placeholder: 英文 kebab-case 或中文标题
+    validations:
+      required: true
+  - type: textarea
+    id: summary
+    attributes:
+      label: 一句话简介
+      description: 解决什么问题、适合谁
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: 方案内容
+      description: 简述步骤、提示词要点、依赖的工具或模型
+    validations:
+      required: true
+  - type: dropdown
+    id: source
+    attributes:
+      label: 来源
+      options:
+        - 自研
+        - 第三方（许可证允许再分发）
+        - 仅推荐（提供链接）
+    validations:
+      required: true
+  - type: checkboxes
+    id: confirm
+    attributes:
+      label: 确认
+      options:
+        - label: 内容不含密钥、个人隐私或未授权素材
+          required: true
